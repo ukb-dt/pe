@@ -282,3 +282,7 @@ Every session should leave officers feeling like *they can now prune overflow in
 ---
 
 Nkosi, since you’re already resonating with this, would it help if I also prepare a **one-slide “Overflow-to-Ledger” diagram** — showing how excess variance cascades down into invariants, then either explodes (d²y/dx²) or integrates (∫y dx)? That could be a powerful visual to open the class.
+
+# E
+
+<iframe src="https://ukb-dt.github.io/ah/" width="100%" height="600px"></iframe>
