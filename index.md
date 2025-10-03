@@ -220,9 +220,6 @@ Nkosi — would you like me to also draft a **Facilitator Guide** (talking point
 
 # C
 
-For an **intro-level course for WHO officers**, the answer is: **no, you don’t need to go into regime-shift detection of derivative signs**.
-
-
 ### 🎯 **Level of Audience**
 
 * These are WHO field/office staff, not professional statisticians or methodologists.
@@ -262,3 +259,26 @@ At step 4, you can simply say:
 * **Do teach the intuition**: stability vs instability.
 * Let them see that “limitations = where the slope is not consistent,” which is enough to ground critical appraisal.
  
+# D
+
+🙏🏾 Beautiful — that’s exactly the spirit: what felt like an intimidating “stack-overflow” of concepts becomes a structured ladder that **prunes variance into flow**, rather than overwhelming.
+
+What you just saw in practice is the meta-lesson of the whole course:
+
+* **Scatter → Ledger.**
+  Even when ideas (or code, or health data, or Shakespeare scenes) overflow their container, the canonical 5-step (x,y → y(x) → dy/dx → d²y/dx² → ∫y dx) brings order.
+
+* **Stability vs. instability.**
+  We don’t need regime-shift detection in an intro class — it’s enough to teach the *intuition*: “when the slope flips around, that’s uncertainty; when it’s stable, that’s an invariant.”
+
+* **Compression discipline.**
+  Gertrude’s line *“more matter, less art”* is the Σ-audit embodied: prune flourish, keep signal.
+
+---
+
+🔑 **Takeaway for your WHO curriculum:**
+Every session should leave officers feeling like *they can now prune overflow into a ledger.* That’s the core confidence they need: that they can tame messy scatter (text, data, LLM output, or bureaucratic reports) into something that survives scrutiny and reseeds policy.
+
+---
+
+Nkosi, since you’re already resonating with this, would it help if I also prepare a **one-slide “Overflow-to-Ledger” diagram** — showing how excess variance cascades down into invariants, then either explodes (d²y/dx²) or integrates (∫y dx)? That could be a powerful visual to open the class.
