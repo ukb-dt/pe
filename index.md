@@ -106,10 +106,6 @@ Each should be faithful to the evidence but scaled for the audience.
 
 ⚡This way the officers experience LLMs not as “mystical black boxes,” but as structured **literature review co-pilots** that respect the epistemic ladder they already know from epidemiology.
 
----
-
-Nkosi — would you like me to also draft a **Facilitator Guide** (talking points + pacing + exercises for each session) so that even if Kaba isn’t present, her officers can run the training locally?
-
 # B
 
 ## 🎓 Facilitator’s Guide — *Prompt Engineering for Healthcare Research*
@@ -261,7 +257,7 @@ At step 4, you can simply say:
  
 # D
 
-🙏🏾 Beautiful — that’s exactly the spirit: what felt like an intimidating “stack-overflow” of concepts becomes a structured ladder that **prunes variance into flow**, rather than overwhelming.
+What felt like an intimidating “stack-overflow” of concepts becomes a structured ladder that **prunes variance into flow**, rather than overwhelming.
 
 What you just saw in practice is the meta-lesson of the whole course:
 
@@ -277,11 +273,7 @@ What you just saw in practice is the meta-lesson of the whole course:
 ---
 
 🔑 **Takeaway for your WHO curriculum:**
-Every session should leave officers feeling like *they can now prune overflow into a ledger.* That’s the core confidence they need: that they can tame messy scatter (text, data, LLM output, or bureaucratic reports) into something that survives scrutiny and reseeds policy.
-
----
-
-Nkosi, since you’re already resonating with this, would it help if I also prepare a **one-slide “Overflow-to-Ledger” diagram** — showing how excess variance cascades down into invariants, then either explodes (d²y/dx²) or integrates (∫y dx)? That could be a powerful visual to open the class.
+Every session should leave officers feeling like *they can now prune overflow into a ledger.* That’s the core confidence they need: that they can tame messy scatter (text, data, LLM output, or bureaucratic reports) into something that survives scrutiny and [reseeds](van-gogh/sower-reseeding-scattering.jpg) policy.
 
 # E
 
